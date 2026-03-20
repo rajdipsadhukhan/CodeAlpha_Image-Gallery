@@ -21,7 +21,7 @@ A modern, responsive image gallery web application built using HTML, CSS, and Ja
 ## 🛠️ Tech Stack
 
 - HTML5
-- CSS3 (Glassmorphism + Responsive Design)
+- CSS3 (Responsive Design)
 - JavaScript (DOM + LocalStorage)
 
 ---
