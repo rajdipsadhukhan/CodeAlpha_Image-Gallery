@@ -30,7 +30,7 @@ A modern, responsive image gallery web application built using HTML, CSS, and Ja
 
 👉 ## 🚀 Live Demo
 
-👉 [Aesthetica - Image Gallery](https://your-link.netlify.app)
+👉 [Aesthetica - Image Gallery](https://aestheticabyraj.netlify.app/)
 
 ---
 
